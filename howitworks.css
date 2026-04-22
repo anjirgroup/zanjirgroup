@@ -1,0 +1,302 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f8f7f7;
+    color:#111;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    width:100%;
+    padding:20px 60px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:absolute;
+    top:0;
+    left:0;
+    z-index:100;
+}
+
+/* LOGO */
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:white;
+}
+
+.logo span{
+    font-weight:300;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#2ecc71;
+}
+
+/* RIGHT MENU */
+.right-menu{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+/* SELECT */
+select{
+    background:none;
+    border:none;
+    color:white;
+    font-size:16px;
+    outline:none;
+    cursor:pointer;
+}
+
+/* BUTTON */
+.login-btn{
+    padding:12px 22px;
+    background:#1f8b4c;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    cursor:pointer;
+    border:none;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#25a55d;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    width:100%;
+    height:100vh;
+    display:flex;
+
+    /* 👇 ENG MUHIM QISM */
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+
+    gap:20px;
+    padding:120px 20px;
+
+    background:url("dylan-gillis-KdeqA3aTnBY-unsplash.jpg") center/cover no-repeat;
+    position:relative;
+}
+
+/* DARK OVERLAY */
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+}
+
+/* TEXT ABOVE OVERLAY */
+.hero h1,
+.hero p{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:56px;
+    color:white;
+}
+
+.hero p{
+    max-width:700px;
+    color:#ddd;
+    line-height:1.6;
+}
+.login-box{
+    width: 420px;
+    padding: 25px;
+
+    /* GLASS EFFECT */
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+
+    backdrop-filter: blur(12px);
+
+    /* SHADOW */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+/* hover effekti */
+.login-box:hover{
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* ================= INTRO ================= */
+
+.intro{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.intro h2{
+    font-size:32px;
+    color:#16a34a;
+    margin-bottom:10px;
+}
+
+.intro p{
+    max-width:850px;
+    margin:auto;
+    opacity:0.7;
+}
+
+/* ================= STEPS ================= */
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    padding:60px 80px;
+}
+
+/* CARD */
+.card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    border:1px solid #eee;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+    border-color:#16a34a;
+}
+
+/* IMAGE */
+.img-box{
+    height:150px;
+    border-radius:12px;
+    margin-bottom:15px;
+    background-size:cover;
+    background-position:center;
+}
+
+/* IMAGES */
+.card:nth-child(1) .img-box{
+    background:url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f") center/cover no-repeat;
+}
+.card:nth-child(2) .img-box{
+    background:url("https://images.unsplash.com/photo-1555949963-aa79dcee981c") center/cover no-repeat;
+}
+.card:nth-child(3) .img-box{
+    background:url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d") center/cover no-repeat;
+}
+.card:nth-child(4) .img-box{
+    background:url("https://images.unsplash.com/photo-1556742400-b5d4f4a8b8d0") center/cover no-repeat;
+}
+.card:nth-child(5) .img-box{
+    background:url("https://images.unsplash.com/photo-1601584115197-04ecc0da31d7") center/cover no-repeat;
+}
+.card:nth-child(6) .img-box{
+    background:url("https://images.unsplash.com/photo-1551288049-bebda4e38f71") center/cover no-repeat;
+}
+
+/* TEXT */
+.card h3{
+    color:#16a34a;
+    margin-bottom:10px;
+}
+
+.card p{
+    opacity:0.7;
+    margin-bottom:10px;
+}
+
+.card ul{
+    padding-left:18px;
+    opacity:0.75;
+}
+
+.card ul li{
+    margin-bottom:5px;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    text-align:center;
+    padding:90px 20px;
+    background:#fff;
+}
+
+.cta h2{
+    font-size:32px;
+    color:#16a34a;
+    margin-bottom:10px;
+}
+
+.cta a{
+    display:inline-block;
+    padding:12px 26px;
+    background:#16a34a;
+    color:#fff;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#fff;
+    opacity:0.7;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+    .steps{
+        grid-template-columns:1fr;
+        padding:30px;
+    }
+
+    header{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
+}

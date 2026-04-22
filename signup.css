@@ -1,0 +1,164 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* BODY */
+body{
+    background:#f8fafc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+/* CONTAINER */
+.container{
+    width:100%;
+    max-width:700px;
+}
+
+/* CARD */
+.left{
+    background:#ffffff;
+    padding:45px;
+    border-radius:16px;
+
+    border:1px solid #eee;
+    box-shadow:0 15px 50px rgba(0,0,0,0.06);
+}
+
+/* TITLE */
+.left h1{
+    font-size:28px;
+    margin-bottom:8px;
+    color:#111;
+}
+
+.left p{
+    color:#666;
+    margin-bottom:25px;
+    font-size:14px;
+}
+
+/* LABEL */
+form label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-size:13px;
+    font-weight:500;
+    color:#444;
+}
+
+/* INPUT */
+input, textarea{
+    width:100%;
+    padding:13px;
+
+    border-radius:10px;
+    border:1px solid #ddd;
+
+    background:#fff;
+    color:#111;
+
+    font-size:14px;
+    transition:0.25s;
+}
+
+/* PLACEHOLDER */
+input::placeholder,
+textarea::placeholder{
+    color:#aaa;
+}
+
+/* HOVER */
+input:hover, textarea:hover{
+    border-color:#bbb;
+}
+
+/* 🔥 FOCUS (yozayotganda yashil glow) */
+input:focus, textarea:focus{
+    outline:none;
+    border-color:#2ecc71;
+    box-shadow:0 0 0 3px rgba(46,204,113,0.2);
+}
+
+/* ✅ SUCCESS */
+input.success{
+    border-color:#2ecc71;
+    box-shadow:0 0 0 3px rgba(46,204,113,0.25);
+}
+
+/* ❌ ERROR */
+input.error{
+    border-color:#e74c3c;
+    box-shadow:0 0 0 3px rgba(231,76,60,0.25);
+}
+
+/* TEXTAREA */
+textarea{
+    min-height:110px;
+    resize:none;
+}
+
+/* ROW */
+.row{
+    display:flex;
+    gap:15px;
+}
+
+.row div{
+    flex:1;
+}
+
+/* BUTTON */
+.btn{
+    width:100%;
+    margin-top:25px;
+    padding:14px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#2c3e50;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+
+    transition:0.2s;
+}
+
+.btn:hover{
+    background:#1a252f;
+    transform:translateY(-1px);
+}
+
+/* LOGIN */
+.login{
+    text-align:center;
+    margin-top:20px;
+    color:#666;
+    font-size:14px;
+}
+
+.login a{
+    color:#2c3e50;
+    text-decoration:none;
+    font-weight:500;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+    .left{
+        padding:30px;
+    }
+
+    .row{
+        flex-direction:column;
+    }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muvaffaqiyatli</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+/* CARD */
+.box{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+
+    padding:50px;
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 0 40px rgba(46,204,113,0.4);
+    animation:fadeIn 1s ease;
+}
+
+/* ICON */
+.icon{
+    font-size:60px;
+    margin-bottom:20px;
+    color:#2ecc71;
+
+    animation:pop 0.6s ease;
+}
+
+/* TEXT */
+h1{
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+p{
+    color:#ddd;
+    margin-bottom:25px;
+}
+
+/* BUTTON */
+a{
+    display:inline-block;
+    padding:12px 30px;
+
+    border-radius:10px;
+    text-decoration:none;
+
+    background:linear-gradient(135deg,#2ecc71,#27ae60);
+    color:white;
+
+    transition:0.3s;
+}
+
+a:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px rgba(46,204,113,0.7);
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes pop{
+    from{transform:scale(0);}
+    to{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <div class="icon">✅</div>
+
+    <h1>Muvaffaqiyatli!</h1>
+    <p>Siz ro‘yxatdan muvaffaqiyatli o‘tdingiz</p>
+
+    <a href="index.html">Bosh sahifaga qaytish</a>
+</div>
+
+</body>
+</html>
